@@ -1,0 +1,22 @@
+.info-style {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 1px solid #f7f7f73a;
+  padding: 4px 16px;
+  border-radius: 4px;
+}
+
+#board {
+  display: grid;
+  flex-grow: 1;
+  grid-template-columns: repeat(auto-fill, minmax(20px, 1fr));
+  grid-template-rows: repeat(auto-fill, minmax(20px, 1fr));
+}
+
+.block {
+  border: 1px solid #f7f7f73a;
+}

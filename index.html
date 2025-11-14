@@ -9,8 +9,40 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
-    <h1>Snake Game</h1>
+<body class="bg-[#111] text-[#f7f7f7]">
+
+    <!-- main container  -->
+    <main class="py-4 px-20">
+
+        <!-- scores sections  -->
+        <section class="w-full flex flex-col gap-4 h-[94vh]">
+            <div class="infos flex justify-between">
+                <!-- highScore info  -->
+                <div class="highScore-info info-style">
+                    <div class="title">High Score :</div>
+                    <div id="highScore">0</div>
+                </div>
+
+                <!-- currentScore info  -->
+                <div class="currentScore-info info-style">
+                    <div class="title">Score :</div>
+                    <div id="currentScore">0</div>
+                </div>
+
+                <!-- time info  -->
+                <div class="time-info info-style">
+                    <div class="title">Time :</div>
+                    <div id="time">0</div>
+                </div>
+            </div>
+
+            <!-- game container  -->
+            <div id="board" class="border-[1px] border-[#f2f2f28a] max-w-[95%] mx-auto">
+            </div>
+        </section>
+
+    </main>
+
     <script src="script.js"></script>
 </body>
 
