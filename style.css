@@ -20,3 +20,11 @@
 .block {
   border: 1px solid #f7f7f73a;
 }
+
+.fill {
+  background-color: blueviolet;
+}
+
+.food {
+  background-color: yellowgreen;
+}
