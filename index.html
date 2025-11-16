@@ -14,8 +14,9 @@
     <!-- main container  -->
     <main class="py-4 px-20">
 
-        <!-- scores sections  -->
-        <section class="w-full flex flex-col gap-4 h-[94vh]">
+        <!-- game dashboard -->
+        <section class="max-w-5xl mx-auto flex flex-col gap-4 h-[94vh]">
+            <!-- scores sections  -->
             <div class="infos flex justify-between">
                 <!-- highScore info  -->
                 <div class="highScore-info info-style">
@@ -37,9 +38,26 @@
             </div>
 
             <!-- game container  -->
-            <div id="board" class="border-[1px] border-[#f2f2f28a] max-w-[95%] mx-auto">
+            <div id="board" class="border-[1px] border-[#f2f2f28a] w-full mx-auto">
             </div>
         </section>
+
+        <!-- start screen -->
+        <div id="modal"
+            class="w-full h-screen fixed bg-black/50 top-0 left-0 flex items-center justify-center flex-col gap-2 backdrop-blur-sm">
+            <h1 class="text-4xl font-bold uppercase">Welcome to snake game</h1>
+            <p class="text-xl">Press any arrow key to start</p>
+        </div>
+
+        <div id="gameOverModal"
+            class="w-full h-screen fixed bg-black/50 top-0 left-0 flex items-center justify-center flex-col gap-2 hidden backdrop-blur-sm">
+            <h1 class="text-4xl font-bold uppercase">Game Over</h1>
+            <h2 class="text-2xl font-semibold">
+                Your score :
+                <span id="gameOverScore">0</span>
+            </h2>
+            <p class="text-medium text-white/50">Press any arrow key to restart</p>
+        </div>
 
     </main>
 
