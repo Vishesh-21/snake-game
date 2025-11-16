@@ -17,9 +17,9 @@
   grid-template-rows: repeat(auto-fill, minmax(20px, 1fr));
 }
 
-.block {
+/* .block {
   border: 1px solid #f7f7f73a;
-}
+} */
 
 .fill {
   background-color: blueviolet;

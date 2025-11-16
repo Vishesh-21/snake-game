@@ -21,6 +21,7 @@ let currentScore = 0;
 let direction = "right";
 let nextDirection = "right";
 let intervalId = null;
+let timeValId = null;
 let highestScore = localStorage.getItem("highestScore") || 0;
 
 highScore.textContent = highestScore;
@@ -42,6 +43,23 @@ function updateHighScore() {
     highScore.textContent = highestScore;
     localStorage.setItem("highestScore", highestScore);
   }
+}
+
+//function to formate time
+function formatTime(time) {
+  const minutes = Math.floor(time / 60);
+  const seconds = time % 60;
+  return `${minutes.toString().padStart(2, "0")}:${seconds
+    .toString()
+    .padStart(2, "0")}`;
+}
+
+function startTimer() {
+  let time = 0;
+  timeValId = setInterval(() => {
+    time += 1;
+    timeEl.textContent = formatTime(time);
+  }, 1000);
 }
 
 // ======= Board Functions =======
@@ -138,6 +156,7 @@ function changeDirection(e) {
 
 function startGame() {
   resetScore();
+  startTimer();
   modal.classList.add("hidden");
   gameOverModal.classList.add("hidden");
   direction = "right";
@@ -151,6 +170,8 @@ function startGame() {
 }
 
 function endGame() {
+  clearInterval(timeValId);
+  timeEl.textContent = 0;
   clearInterval(intervalId);
   gameOverScore.textContent = currentScore;
   modal.classList.remove("hidden");
